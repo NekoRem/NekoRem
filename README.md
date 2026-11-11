@@ -1,4 +1,4 @@
-<h1 align="left">Currently investing time into frontend/backend web development.</h1>
+<h1 align="left">Currently investing time into pcb design and engineering.</h1>
 
 ###
 
